@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio | Café com Açúcar</title>
+
+    <meta name="description" content="Conheça o cardápio fictício do Café com Açúcar, com cafés especiais, bebidas geladas, doces artesanais e salgados.">
+    <meta name="keywords" content="cardápio, café, cappuccino, doces, salgados, cafeteria">
+    <meta name="author" content="Maria Rodrigues">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-mug-hot"></i>
+                Café com Açúcar
+            </a>
+
+            <nav id="menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cardapio.html" class="active">Cardápio</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+
+            <button id="menu-btn" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div>
+            <h1>Nosso Cardápio</h1>
+            <p>Cafés especiais, bebidas geladas, doces artesanais e salgados preparados com carinho.</p>
+        </div>
+    </section>
+
+    <main>
+        <section class="cardapio">
+            <div class="container">
+
+                <div class="filtros">
+                    <button class="filtro-btn ativo" data-categoria="todos">Todos</button>
+                    <button class="filtro-btn" data-categoria="cafes">Cafés</button>
+                    <button class="filtro-btn" data-categoria="bebidas">Bebidas Geladas</button>
+                    <button class="filtro-btn" data-categoria="doces">Doces</button>
+                    <button class="filtro-btn" data-categoria="salgados">Salgados</button>
+                </div>
+
+                <div class="cardapio-grid">
+
+                    <article class="produto" data-categoria="cafes">
+                        <img src="img/cafe-1.jpg" alt="Café espresso">
+                        <div class="produto-info">
+                            <h3>Espresso</h3>
+                            <p>Café intenso, aromático e preparado na hora.</p>
+                            <span class="preco">R$ 8,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="cafes">
+                        <img src="img/cafe-2.jpg" alt="Cappuccino cremoso">
+                        <div class="produto-info">
+                            <h3>Cappuccino</h3>
+                            <p>Café espresso com leite vaporizado e espuma cremosa.</p>
+                            <span class="preco">R$ 14,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="cafes">
+                        <img src="img/cafe-3.jpg" alt="Café latte">
+                        <div class="produto-info">
+                            <h3>Latte</h3>
+                            <p>Bebida suave com café espresso e leite cremoso.</p>
+                            <span class="preco">R$ 15,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="cafes">
+                        <img src="img/cafe-4.jpg" alt="Mocha com chocolate">
+                        <div class="produto-info">
+                            <h3>Mocha</h3>
+                            <p>Combinação de café, leite e chocolate.</p>
+                            <span class="preco">R$ 16,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="bebidas">
+                        <img src="img/bebida-1.jpg" alt="Iced Latte">
+                        <div class="produto-info">
+                            <h3>Iced Latte</h3>
+                            <p>Café gelado com leite, ideal para dias quentes.</p>
+                            <span class="preco">R$ 17,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="bebidas">
+                        <img src="img/bebida-2.jpg" alt="Frappé gelado">
+                        <div class="produto-info">
+                            <h3>Frappé</h3>
+                            <p>Bebida gelada, cremosa e levemente adocicada.</p>
+                            <span class="preco">R$ 19,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="doces">
+                        <img src="img/doce-1.jpg" alt="Brownie artesanal">
+                        <div class="produto-info">
+                            <h3>Brownie</h3>
+                            <p>Brownie artesanal com textura macia e sabor marcante.</p>
+                            <span class="preco">R$ 12,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="doces">
+                        <img src="img/doce-2.jpg" alt="Cheesecake">
+                        <div class="produto-info">
+                            <h3>Cheesecake</h3>
+                            <p>Sobremesa cremosa com base crocante e cobertura especial.</p>
+                            <span class="preco">R$ 18,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="doces">
+                        <img src="img/doce-3.jpg" alt="Cookie artesanal">
+                        <div class="produto-info">
+                            <h3>Cookie</h3>
+                            <p>Cookie artesanal com gotas de chocolate.</p>
+                            <span class="preco">R$ 9,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="salgados">
+                        <img src="img/salgado-1.jpg" alt="Monteiro Lopes brasileiro">
+                        <div class="produto-info">
+                            <h3>Monteiro Lopes</h3>
+                            <p>Salgado brasileiro com sabor caseiro e massa macia.</p>
+                            <span class="preco">R$ 10,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="salgados">
+                        <img src="img/salgado-2.jpg" alt="Pão de queijo">
+                        <div class="produto-info">
+                            <h3>Pão de Queijo</h3>
+                            <p>Tradicional, quentinho e perfeito para acompanhar um café.</p>
+                            <span class="preco">R$ 9,90</span>
+                        </div>
+                    </article>
+
+                    <article class="produto" data-categoria="salgados">
+                        <img src="img/salgado-3.jpg" alt="Sanduíche natural">
+                        <div class="produto-info">
+                            <h3>Sanduíche Natural</h3>
+                            <p>Opção leve com ingredientes frescos e sabor equilibrado.</p>
+                            <span class="preco">R$ 18,90</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div>
+                <h3>Café com Açúcar</h3>
+                <p>A doçura que aquece seus momentos.</p>
+            </div>
+
+            <div>
+                <h3>Contato</h3>
+                <p>Belém - PA</p>
+                <p>(91) 3333-2026</p>
+                <p>contato@cafecomacucar.com</p>
+            </div>
+
+            <div>
+                <h3>Funcionamento</h3>
+                <p>Segunda a Sexta: 07h às 20h</p>
+                <p>Sábado: 08h às 18h</p>
+                <p>Domingo: 08h às 14h</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Café com Açúcar - Todos os direitos reservados.</p>
+            <p>Este website foi desenvolvido exclusivamente para fins acadêmicos como projeto da disciplina de Desenvolvimento Front-End. A cafeteria "Café com Açúcar" é fictícia e não representa um estabelecimento comercial real.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

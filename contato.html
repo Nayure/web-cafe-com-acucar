@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Café com Açúcar</title>
+
+    <meta name="description" content="Entre em contato com o Café com Açúcar, cafeteria fictícia em Belém - PA criada para fins acadêmicos.">
+    <meta name="keywords" content="contato, cafeteria, Café com Açúcar, Belém, formulário">
+    <meta name="author" content="Maria Rodrigues">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-mug-hot"></i>
+                Café com Açúcar
+            </a>
+
+            <nav id="menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html" class="active">Contato</a></li>
+                </ul>
+            </nav>
+
+            <button id="menu-btn" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div>
+            <h1>Contato</h1>
+            <p>Envie sua mensagem, sugestão ou dúvida pelo formulário abaixo.</p>
+        </div>
+    </section>
+
+    <main>
+        <section class="contato">
+            <div class="container contato-grid">
+
+                <aside class="info-contato">
+                    <h2>Fale Conosco</h2>
+
+                    <div class="info-item">
+                        <p><i class="fa-solid fa-location-dot"></i> Av. das Mangueiras, 1250 - Umarizal, Belém - PA</p>
+                    </div>
+
+                    <div class="info-item">
+                        <p><i class="fa-solid fa-phone"></i> (91) 3333-2026</p>
+                    </div>
+
+                    <div class="info-item">
+                        <p><i class="fa-solid fa-envelope"></i> contato@cafecomacucar.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <p><i class="fa-solid fa-clock"></i> Segunda a Sexta: 07h às 20h</p>
+                        <p>Sábado: 08h às 18h</p>
+                        <p>Domingo: 08h às 14h</p>
+                    </div>
+                </aside>
+
+                <div class="form-box">
+                    <h2>Envie uma mensagem</h2>
+
+                    <form id="form-contato" novalidate>
+
+                        <div class="form-grupo">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                            <small class="erro" id="erro-nome"></small>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+                            <small class="erro" id="erro-email"></small>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="assunto">Assunto</label>
+                            <input type="text" id="assunto" name="assunto" placeholder="Digite o assunto">
+                            <small class="erro" id="erro-assunto"></small>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem"></textarea>
+                            <small class="erro" id="erro-mensagem"></small>
+                        </div>
+
+                        <button type="submit" class="btn">Enviar Mensagem</button>
+
+                        <div class="mensagem-sucesso" id="mensagem-sucesso">
+                            Mensagem enviada com sucesso! Obrigado pelo contato.
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div>
+                <h3>Café com Açúcar</h3>
+                <p>A doçura que aquece seus momentos.</p>
+            </div>
+
+            <div>
+                <h3>Contato</h3>
+                <p>Belém - PA</p>
+                <p>(91) 3333-2026</p>
+                <p>contato@cafecomacucar.com</p>
+            </div>
+
+            <div>
+                <h3>Funcionamento</h3>
+                <p>Segunda a Sexta: 07h às 20h</p>
+                <p>Sábado: 08h às 18h</p>
+                <p>Domingo: 08h às 14h</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Café com Açúcar - Todos os direitos reservados.</p>
+            <p>Este website foi desenvolvido exclusivamente para fins acadêmicos como projeto da disciplina de Desenvolvimento Front-End. A cafeteria "Café com Açúcar" é fictícia e não representa um estabelecimento comercial real.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/contato.js"></script>
+
+</body>
+</html>
